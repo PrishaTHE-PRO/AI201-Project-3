@@ -1,0 +1,42 @@
+{
+  "baseline_accuracy": 0.6333,
+  "finetuned_accuracy": 0.3333,
+  "improvement": -0.3,
+  "test_set_size": 30,
+  "label_map": {
+    "analysis": 0,
+    "hot_take": 1,
+    "reaction": 2
+  },
+  "model": "distilbert-base-uncased",
+  "finetuned_confusion_matrix": {
+    "labels": ["analysis", "hot_take", "reaction"],
+    "rows_are_true_labels_columns_are_predictions": [
+      [7, 4, 0],
+      [7, 3, 0],
+      [5, 4, 0]
+    ]
+  },
+  "finetuned_per_class_metrics": {
+    "analysis": {
+      "precision": 0.368,
+      "recall": 0.636,
+      "f1": 0.467
+    },
+    "hot_take": {
+      "precision": 0.273,
+      "recall": 0.3,
+      "f1": 0.286
+    },
+    "reaction": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "missing_from_saved_outputs": [
+    "baseline per-class metrics",
+    "exact fine-tuned wrong-prediction examples",
+    "sample classification confidence scores"
+  ]
+}
